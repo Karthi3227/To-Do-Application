@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <h1>TaskFlow</h1>
+        <p class="subtitle">Stay organized, achieve more</p>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off" />
+            <button id="addTaskBtn">
+                <i class="fas fa-plus"></i>
+            </button>
+        </div>
+
+        <div class="tab-container">
+            <button class="tab-btn active" data-filter="all">
+                <i class="fas fa-tasks"></i>
+                <span>All</span>
+                <span class="count" id="countAll">0</span>
+            </button>
+            <button class="tab-btn" data-filter="active">
+                <i class="fas fa-circle-dot"></i>
+                <span>Active</span>
+                <span class="count" id="countActive">0</span>
+            </button>
+            <button class="tab-btn" data-filter="completed">
+                <i class="fas fa-check-circle"></i>
+                <span>Completed</span>
+                <span class="count" id="countCompleted">0</span>
+            </button>
+            <button class="tab-btn" data-filter="trash">
+                <i class="fas fa-trash"></i>
+                <span>Trash</span>
+                <span class="count" id="countTrash">0</span>
+            </button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
